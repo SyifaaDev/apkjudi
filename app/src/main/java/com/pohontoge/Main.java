@@ -17,7 +17,7 @@ import android.widget.TextView;
 public class Main extends Activity {
 
     /** URL website utama. GANTI bagian ini ke website kamu. */
-    private static final String HOME_URL = "https://example.com/";
+    private static final String HOME_URL = "https://rajawalikuastro.com";
 
     private WebView webView;
     private String allowedHost = "";
