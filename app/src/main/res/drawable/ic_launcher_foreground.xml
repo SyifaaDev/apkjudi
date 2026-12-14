@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res-auto"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Trunk -->
+    <path
+        android:fillColor="@color/ic_launcher_trunk"
+        android:pathData="M48,58h12v28h-12z" />
+    <!-- Canopy: tiga lingkaran -->
+    <path
+        android:fillColor="@color/ic_launcher_tree"
+        android:pathData="M34,42a20,20 0 1,0 40,0a20,20 0 1,0 -40,0z
+            M22,54a14,14 0 1,0 28,0a14,14 0 1,0 -28,0z
+            M58,54a14,14 0 1,0 28,0a14,14 0 1,0 -28,0z" />
+</vector>
