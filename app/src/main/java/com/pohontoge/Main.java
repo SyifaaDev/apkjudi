@@ -36,7 +36,6 @@ public class Main extends Activity {
         } catch (Throwable t) {
             // WebView sistem rusak / tidak tersedia: tampilkan pesan, jangan force close
             TextView tv = new TextView(this);
-            tv.setText("WebView tidak tersedia di perangkat ini.");
             tv.setGravity(Gravity.CENTER);
             tv.setPadding(48, 48, 48, 48);
             setContentView(tv);

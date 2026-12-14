@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="colorPrimary">#2E7D32</color>
-    <color name="colorPrimaryDark">#1B5E20</color>
-    <color name="ic_launcher_background">#F1F8E9</color>
-    <color name="ic_launcher_tree">#2E7D32</color>
-    <color name="ic_launcher_trunk">#5D4037</color>
+    <color name="colorPrimary">#B71C1C</color>
+    <color name="colorPrimaryDark">#7F0000</color>
+    <color name="ic_launcher_background">#B71C1C</color>
+    <color name="ic_launcher_gold">#F2B705</color>
+    <color name="ic_launcher_gold_dark">#6D4C00</color>
+    <color name="ic_launcher_red">#C62828</color>
+    <color name="ic_launcher_coin">#FFE082</color>
 </resources>

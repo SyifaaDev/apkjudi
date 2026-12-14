@@ -4,14 +4,52 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- Trunk -->
+
+    <!-- Badan -->
     <path
-        android:fillColor="@color/ic_launcher_trunk"
-        android:pathData="M48,58h12v28h-12z" />
-    <!-- Canopy: tiga lingkaran -->
+        android:fillColor="@color/ic_launcher_gold"
+        android:pathData="M38,70a16,16 0 1,0 32,0a16,16 0 1,0 -32,0z" />
+
+    <!-- Kaki depan kiri -->
     <path
-        android:fillColor="@color/ic_launcher_tree"
-        android:pathData="M34,42a20,20 0 1,0 40,0a20,20 0 1,0 -40,0z
-            M22,54a14,14 0 1,0 28,0a14,14 0 1,0 -28,0z
-            M58,54a14,14 0 1,0 28,0a14,14 0 1,0 -28,0z" />
+        android:fillColor="@color/ic_launcher_gold"
+        android:pathData="M32,80a6,6 0 1,0 12,0a6,6 0 1,0 -12,0z" />
+
+    <!-- Lengan terangkat (maneki-neko) -->
+    <path
+        android:fillColor="@color/ic_launcher_gold"
+        android:pathData="M66,44H72V64H66Z" />
+    <path
+        android:fillColor="@color/ic_launcher_gold"
+        android:pathData="M69,40a7,7 0 1,0 14,0a7,7 0 1,0 -14,0z" />
+
+    <!-- Kepala -->
+    <path
+        android:fillColor="@color/ic_launcher_gold"
+        android:pathData="M37,44a17,17 0 1,0 34,0a17,17 0 1,0 -34,0z" />
+
+    <!-- Telinga -->
+    <path
+        android:fillColor="@color/ic_launcher_gold"
+        android:pathData="M39,34L38,17L52,30Z" />
+    <path
+        android:fillColor="@color/ic_launcher_gold"
+        android:pathData="M69,34L70,17L56,30Z" />
+
+    <!-- Mata dan hidung -->
+    <path
+        android:fillColor="@color/ic_launcher_gold_dark"
+        android:pathData="M44.5,42a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0z
+            M58.5,42a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0z
+            M52.2,49a1.8,1.8 0 1,0 3.6,0a1.8,1.8 0 1,0 -3.6,0z" />
+
+    <!-- Kalung merah -->
+    <path
+        android:fillColor="@color/ic_launcher_red"
+        android:pathData="M44,58H64V63H44Z" />
+
+    <!-- Koin keberuntungan -->
+    <path
+        android:fillColor="@color/ic_launcher_coin"
+        android:pathData="M48,72a6,6 0 1,0 12,0a6,6 0 1,0 -12,0z" />
 </vector>
