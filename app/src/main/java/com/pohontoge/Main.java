@@ -15,7 +15,10 @@ import android.webkit.WebViewClient;
 import android.widget.TextView;
 
 public class Main extends Activity {
-    private static final String HOME_URL = "https://google.com/";
+
+    /** URL website utama. GANTI bagian ini ke website kamu. */
+    private static final String HOME_URL = "https://example.com/";
+
     private WebView webView;
     private String allowedHost = "";
 
@@ -31,7 +34,9 @@ public class Main extends Activity {
         try {
             webView = new WebView(this);
         } catch (Throwable t) {
+            // WebView sistem rusak / tidak tersedia: tampilkan pesan, jangan force close
             TextView tv = new TextView(this);
+            tv.setText("WebView tidak tersedia di perangkat ini.");
             tv.setGravity(Gravity.CENTER);
             tv.setPadding(48, 48, 48, 48);
             setContentView(tv);
@@ -63,6 +68,7 @@ public class Main extends Activity {
         wv.setWebViewClient(new GuardClient());
     }
 
+    /** Hanya izinkan http/https ke domain utama (dan subdomain). Selebihnya ditahan. */
     private boolean isAllowed(String url) {
         if (url == null || allowedHost.isEmpty()) return false;
         Uri u = Uri.parse(url);
@@ -77,11 +83,13 @@ public class Main extends Activity {
 
     private class GuardClient extends WebViewClient {
 
+        // true = navigasi dibatalkan (user tetap di halaman sekarang)
         @Override
         public boolean shouldOverrideUrlLoading(WebView view, String url) {
             return !isAllowed(url);
         }
 
+        // Dipanggil di Android 7.0+ (API 24+)
         @Override
         public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
             if (request == null || request.getUrl() == null) return true;
@@ -91,6 +99,7 @@ public class Main extends Activity {
         @Override
         public void onPageStarted(WebView view, String url, Bitmap favicon) {
             super.onPageStarted(view, url, favicon);
+            // Tangkap redirect server-side / JS yang lolos dari shouldOverrideUrlLoading
             if (url != null
                     && !url.startsWith("about:")
                     && !url.startsWith("data:")
